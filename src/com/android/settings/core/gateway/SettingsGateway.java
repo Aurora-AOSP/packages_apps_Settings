@@ -228,6 +228,7 @@ import com.android.settings.wifi.p2p.WifiP2pSettings;
 import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSettings2;
 import com.android.settings.wifi.tether.WifiTetherSettings;
 
+import com.aurora.polarity.PolaritySettings;
 import org.evolution.settings.EvolutionSettings;
 import org.evolution.settings.display.refreshrate.ScreenRefreshRateFragment;
 import org.evolution.settings.fragments.miscellaneous.SmartPixels;
@@ -450,6 +451,7 @@ public class SettingsGateway {
             SmartPixels.class.getName(),
             RunningServices.class.getName(),
             ScreenRefreshRateFragment.class.getName(),
+            PolaritySettings.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
@@ -503,5 +505,4 @@ public class SettingsGateway {
             Settings.SmartPixelsActivity.class.getName(),
             Settings.DevRunningServicesActivity.class.getName(),
             Settings.ScreenRefreshRateActivity.class.getName(),
-    };
 }

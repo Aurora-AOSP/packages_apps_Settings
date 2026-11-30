@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Aurora AOSP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="polarity_title">Polarity</string>
+    <string name="polarity_summary">Fonts, spoofing, wallpaper</string>
+    <string name="polarity_fonts_title">Fonts</string>
+    <string name="polarity_fonts_summary">System font and emoji style</string>
+    <string name="polarity_spoofing_title">Spoofing</string>
+    <string name="polarity_spoofing_summary">Device and integrity spoofing</string>
+    <string name="polarity_wallpaper_title">Wallpaper</string>
+    <string name="polarity_wallpaper_summary">Choose your home and lock screen wallpaper</string>
+    <string name="menu_key_polarity" translatable="false">top_level_polarity</string>
+</resources>

@@ -272,3 +272,17 @@
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 </PreferenceScreen>
 
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:order="-140"
+        android:key="top_level_polarity_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.aurora.polarity.PolaritySettings"
+            android:icon="@drawable/ic_homepage_polarity"
+            android:key="top_level_polarity"
+            android:order="-160"
+            android:title="@string/polarity_title"
+            android:summary="@string/polarity_summary"
+            settings:highlightableMenuKey="@string/menu_key_polarity"
+            settings:controller="com.aurora.polarity.TopLevelPolarityPreferenceController"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
