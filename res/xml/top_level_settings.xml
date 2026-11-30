@@ -113,7 +113,7 @@
             settings:controller="com.android.settings.display.TopLevelDisplayPreferenceController"/>
 
         <com.android.settings.widget.RestrictedHomepagePreference
-            android:icon="@drawable/ic_settings_wallpaper_filled"
+            android:icon="@drawable/ic_settings_polarity_filled"
             android:key="top_level_wallpaper"
             android:order="-10"
             android:title="@string/wallpaper_settings_title"

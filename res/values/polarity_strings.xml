@@ -13,4 +13,6 @@
     <string name="polarity_wallpaper_title">Wallpaper</string>
     <string name="polarity_wallpaper_summary">Choose your home and lock screen wallpaper</string>
     <string name="menu_key_polarity" translatable="false">top_level_polarity</string>
+    <string name="polarity_clock_styles_title">Clock styles</string>
+    <string name="polarity_clock_styles_summary">Lock screen clock faces and widgets</string>
 </resources>
