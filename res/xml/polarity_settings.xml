@@ -21,6 +21,12 @@
         android:fragment="org.evolution.settings.fragments.lockscreen.ClockStyles" />
 
     <Preference
+        android:key="polarity_dynamic_island"
+        android:title="@string/polarity_dynamic_island_title"
+        android:summary="@string/polarity_dynamic_island_summary"
+        android:fragment="org.evolution.settings.fragments.statusbar.DynamicIslandSettings" />
+
+    <Preference
         android:key="polarity_spoofing"
         android:title="@string/polarity_spoofing_title"
         android:summary="@string/polarity_spoofing_summary"

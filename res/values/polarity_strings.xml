@@ -10,6 +10,8 @@
     <string name="polarity_fonts_summary">System font and emoji style</string>
     <string name="polarity_spoofing_title">Spoofing</string>
     <string name="polarity_spoofing_summary">Device and integrity spoofing</string>
+    <string name="polarity_dynamic_island_title">Dynamic Island</string>
+    <string name="polarity_dynamic_island_summary">Status bar island, size and position</string>
     <string name="polarity_wallpaper_title">Wallpaper</string>
     <string name="polarity_wallpaper_summary">Choose your home and lock screen wallpaper</string>
     <string name="menu_key_polarity" translatable="false">top_level_polarity</string>
